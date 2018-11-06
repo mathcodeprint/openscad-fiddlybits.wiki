@@ -1,1 +1,1 @@
-Brought to you by #mathcodeprint
+Brought to you by @mathcodeprint
